@@ -1,0 +1,5 @@
+restcli
+*.exe
+*.out
+.idea/
+.vscode/
